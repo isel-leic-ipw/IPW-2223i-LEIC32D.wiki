@@ -316,22 +316,20 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - Demonstração de pedidos e resposta HTTP via _curl_, _browser_ e Postman;
 
-- Semântica do métodos HTTP 
-  - GET - Obtenção de uma representação do recurso identificado pelo Uri do pedido
-  - PUT - Criação ou atualização (total) de um recurso identificado pelo Uri do pedido
-    - Permite criar o recurso quando o seu URI é conhecido antes de este existir
-  - DELETE - Remoção de um recurso identificado pelo Uri do pedido
-  - POST - Adição de um recurso como subordinado do recurso identificado pelo Uri do pedido
-    - Forma de criar um recurso quando o URI deste não é conhecido antes de este existir
+- Métodos HTTP 
+  - GET 
+  - PUT 
+  - DELETE 
+  - POST 
 
-- Classificação dos métodos HTTP e conteúdo do *body*:
+- Classificação dos métodos HTTP:
 
-|Método   | Seguro   | Idempotente  | Body     |
-|---------|----------|--------------|----------|
-| GET     |    v     |   v          |          |
-| PUT     |          |   v          |    v     |
-| DELETE  |          |   v          |          |
-| POST    |          |              |    v     |
+|Método   | Seguro   | Idempotente  |
+|---------|----------|--------------|
+| GET     |    v     |   v          | 
+| PUT     |          |   v          |
+| DELETE  |          |   v          |
+| POST    |          |              |
 
 - Seguro
 
