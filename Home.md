@@ -10,7 +10,7 @@ Aulas de Introdução à Programação na Web da turma LEIC32D no inverno de 202
 * [Slack IPW/PI - Geral]()
 * [Slack IPW - LEIC32D]()
 * [Moodle@ISEL IPW-Geral]()
-* [Moodle@ISEL IPW-LEIC32D]()
+* [Moodle@ISEL IPW-LEIC32D](https://2223moodle.isel.pt/course/view.php?id=5599)
 
 ## Docente
 
