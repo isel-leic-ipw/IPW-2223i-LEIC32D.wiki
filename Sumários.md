@@ -1,6 +1,6 @@
 # Aula 01 - Apresentação
 
-- Apresentação da disciplina de Programação na Internet -- PI
+- Apresentação da disciplina de Introdução à Programação na Web - IPW
 - Modo de funcionamento da UC
 - Moodle
   - Informação institucional  
