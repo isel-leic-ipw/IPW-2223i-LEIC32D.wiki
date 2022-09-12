@@ -1,5 +1,5 @@
 ## ISEL - Introdução à Programação na Web
-### LEIC31D - Inverno de 2021/2022
+### LEIC32D - Inverno de 2021/2022
 Aulas de Introdução à Programação na Web da turma LEIC32D no inverno de 2022/2023
 
 * [Sumários](Sumários)
