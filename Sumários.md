@@ -15,7 +15,7 @@
 
 ---
 
-# Aula 02 - Enquadramento da UC de PI. Linguagem JavaScript
+# Aula 02 - Enquadramento da UC de IPW. Linguagem JavaScript
 
 - World Wide Web (WWW)
   - História
