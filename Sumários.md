@@ -7,7 +7,7 @@
   - Divulgação de Mensagens
   - Publicação de notas
 * Slack
-  * No nome de utilizador, usar primeiro e último nome seguido da turma, entre parênteses (e.g. "Filipe Freitas (leirt51d)").
+  * No nome de utilizador, usar primeiro e último nome seguido da turma, entre parênteses (e.g. "Filipe Freitas (leic32d)").
   * [*Workspace* da Unidade Curricular]()
 
 - Regras de avaliação
