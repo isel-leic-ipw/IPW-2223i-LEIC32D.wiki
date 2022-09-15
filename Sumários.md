@@ -33,7 +33,7 @@
 
 ---
 
-- Análise das características da linguagem de programação Javascript como: dinâmica, funcional, untyped, e interpretada.
+- Análise das características da linguagem de programação Javascript:
 
 - Scopes:
   - `let` e `const` – variáveis que **NÃO** podem ser usadas fora do bloco em que foram declaradas. _Temporal Dead Zone_
