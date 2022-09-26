@@ -133,11 +133,11 @@ prototype chain
     - [Registry](https://docs.npmjs.com/misc/registry)
   - npm CLI
     - `npm init` -y - Cria um ficheiro package.json
-    - `npm install jest --save-dev` - instala `jest` como dependência de desenvolvimento.
+    - `npm install mocha chai --save-dev` - instala `chai` como dependência de desenvolvimento.
 
 - Testes unitários com a framework Jest
   - Executar testes
-     - "scripts": { "test": "jest"} no ficheiro package.json
+     - "scripts": { "test": "mocha"} no ficheiro package.json
      - npm run test
 ---
 
