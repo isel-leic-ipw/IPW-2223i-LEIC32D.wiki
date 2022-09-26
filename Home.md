@@ -5,6 +5,7 @@ Aulas de Introdução à Programação na Web da turma LEIC32D no inverno de 202
 * [Sumários](Sumários)
 * [Avaliação](https://github.com/isel-leic-ipw/IPW-2122v-LEIC31N/wiki/Evaluation)
 * [Bibliografia](https://github.com/isel-leic-ipw/IPW-2122v-LEIC31N/wiki/Bibliography)
+* [Assignments](https://github.com/isel-leic-ipw/2223i-IPW-LEIC31D/wiki/PracticalAssignments)
 
 #### Comunicação
 * [Slack Invite Link](https://join.slack.com/t/iselleicipwle-ril5656/shared_invite/zt-1g3kd3vth-Ya2yDw2JZqKPJ5nnFTviQg)
