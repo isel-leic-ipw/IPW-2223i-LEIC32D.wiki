@@ -122,7 +122,7 @@ prototype chain
 - [Eloquent Javascript - Capitulo 5](https://eloquentjavascript.net/05_higher_order.html)
 - [strict mode](http://devdocs.io/javascript/strict_mode)
 
-# Aula 05 - Testes Unitários com Jest. Node.js: Introdução
+# Aula 05 - Testes Unitários com Mocha. Node.js: Introdução
 
 - Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
 
@@ -170,7 +170,8 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 ---
 **Recursos**
- - [Jest](https://jestjs.io/docs/getting-started)
+ - [Mocha]()
+ - [Chai]()
 
 
 # Aula 06 - Promises; Introdução ao protocolo HTTP
