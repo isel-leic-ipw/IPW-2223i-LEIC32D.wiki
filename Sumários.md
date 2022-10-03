@@ -170,8 +170,8 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 ---
 **Recursos**
- - [Mocha]()
- - [Chai]()
+ - [Mocha](https://mochajs.org)
+ - [Chai](https://www.chaijs.com)
 
 
 # Aula 06 - Promises; Introdução ao protocolo HTTP
@@ -231,7 +231,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
     - 500, 502 e 504
 
 - Pedidos HTTP GET usando Promises 
-  - npm install node-fetch@2.6.2
+  - npm install node-fetch
 
 ---
 
