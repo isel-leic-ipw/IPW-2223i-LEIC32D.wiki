@@ -243,7 +243,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - Nas arrow functions comportamento relativo ao this altera-se: o this de uma arrow function é sempre o this que existia no momento da definição. Sendo assim o this não muda dependendo da forma como a função é chamada
 
 - Interface de `Promise`
-  - Função construtora: `new Promise( /* executor */ function(resolve, reject) { ... } )`
+  
   - Criação de uma Promise resolvida: `Promise.resolve`
   - Criação de uma Promise rejeitada: `Promise.reject`
   - Criação de uma Promise que se resolve quando todas as promises passadas como argumento estiverem resolvidas: `Promise.all()`
@@ -261,6 +261,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - `async` / `await` -- construção da linguagem que permite ter uma chamada assíncrona, escrita num idioma semelhante ao síncrono.
   - O código que fica a seguir a um `await` é executado na continuação da Promise
   - `await`só pode ser chamado em funções `async`
+  - Função construtora: `new Promise( /* executor */ function(resolve, reject) { ... } )`
 
 # Aula 09 - World Wide Web, URIs, Protocolo HTTP (Continuação)
 
