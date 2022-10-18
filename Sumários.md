@@ -100,6 +100,12 @@
   - O operador `new` altera o significado do `this` que refere o objecto criado;
   - O construtor retorna implicitamente o novo objecto (`this`) a não ser que haja retorno explícito;
 
+- 4 formas de chamar uma função:
+  1. Como uma função -- this igual ao objeto global ou `undefined` (se em modo `strict`)
+  2. Como um método -- this igual ao target e.g. `target.methodName()`
+  3. Como construtor -- this igual ao objeto criado e.g. `new funcName()`
+  4. com apply() ou call()
+
 - _Prototypes_
   - O protótipo tem a semântica do padrão de desenho Prototype
   - O protótipo serve de “modelo” à criação de novos objectos
