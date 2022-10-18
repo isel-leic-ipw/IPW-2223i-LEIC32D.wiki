@@ -245,7 +245,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - Revisões
   - Object Prototype - hasOwnProperty
-  - CommonJs modules
+  - Ecmascript modules
   - Nas arrow functions comportamento relativo ao this altera-se: o this de uma arrow function é sempre o this que existia no momento da definição. Sendo assim o this não muda dependendo da forma como a função é chamada
 
 - Interface de `Promise`
