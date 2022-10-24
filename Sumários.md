@@ -188,7 +188,6 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   3. `async` / `await` -- semelhante ao idioma síncrono.
 
 - Uma `Promise` pode:
-  - ser concluída com sucesso (`resolved`) ou falha (`rejected`)
   - adicionar um callback a cada caso através de `.then()` ou `.catch()`
   - ter um dos 3 estados: `pending`, `fulfilled `, ou  `rejected`
 
