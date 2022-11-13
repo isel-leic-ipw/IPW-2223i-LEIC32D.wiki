@@ -447,7 +447,7 @@ ElasticSearch Web API
   - Define a estrutura e significado (semântica) dos documentos
   - Elementos, marcas (_Tags_) e Atributos
   - Nós de texto
-  - Estrutura obrigatória de um Documento HTML:
+  - Estrutura base de um Documento HTML:
     - `<!DOCTYPE html>`
     - `<html>`
     - `<body>`
