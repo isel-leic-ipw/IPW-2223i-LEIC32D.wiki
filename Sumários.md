@@ -1,4 +1,4 @@
-# Aula 01 - Apresentação
+# Apresentação
 
 - Apresentação da disciplina de Introdução à Programação na Web - IPW
 - Modo de funcionamento da UC
@@ -15,7 +15,7 @@
 
 ---
 
-# Aula 02 - Enquadramento da UC de IPW. Linguagem JavaScript
+# Enquadramento da UC de IPW. Linguagem JavaScript
 
 - World Wide Web (WWW)
   - História
@@ -72,7 +72,7 @@
 
 ---
 
-# Aula 03 - Linguagem JavaScript: Funções
+# Linguagem JavaScript: Funções
 
 - As funções são declaradas como literais que criam um valor função. 2 formas (existe uma 3ª forma):
   - função sem nome - definição de função - e.g. `function () {}` (função anónima)
@@ -90,7 +90,7 @@
 
 ---
 
-# Aula 04 - Linguagem JavaScript: Funções Continuação
+# Linguagem JavaScript: Funções Continuação
 
 - *Closure* de uma função:
   - Criado um novo por cada invocação da função
@@ -128,7 +128,7 @@ prototype chain
 - [Eloquent Javascript - Capitulo 5](https://eloquentjavascript.net/05_higher_order.html)
 - [strict mode](http://devdocs.io/javascript/strict_mode)
 
-# Aula 05 - Testes Unitários com Mocha. Node.js: Introdução
+# Testes Unitários com Mocha. Node.js: Introdução
 
 - Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
 
@@ -180,7 +180,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
  - [Chai](https://www.chaijs.com)
 
 
-# Aula 06 - Promises; Introdução ao protocolo HTTP
+# Promises; Introdução ao protocolo HTTP
 
 - Modelos assíncronos:
   1. _callback_ `(err, data) => {...}` -- `err` e `data` traduzem os 2 casos de _sucesso_ ou _falha_.
@@ -240,7 +240,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 ---
 
-# Aula 07 - Promises
+# Promises
 
 - Interface de `Promise`
   
@@ -256,14 +256,14 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
   - Capítulo 7 - Simplifying Code Flows with Promises
 
-# Aula 08 - Async/Await - Aula Prática
+# Async/Await - Aula Prática
 
   - `async` / `await` -- construção da linguagem que permite ter uma chamada assíncrona, escrita num idioma semelhante ao síncrono.
   - O código que fica a seguir a um `await` é executado na continuação da Promise
   - `await`só pode ser chamado em funções `async`
   - Função construtora: `new Promise( /* executor */ function(resolve, reject) { ... } )`
 
-# Aula 09 - World Wide Web, URIs, Protocolo HTTP (Continuação)
+# World Wide Web, URIs, Protocolo HTTP (Continuação)
 
 - _World Wide Web_
   - Perspetiva Histórica
@@ -387,7 +387,9 @@ ElasticSearch Web API
 - [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
 - [Getting started with Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html)
 
-# Aula 10 - Módulo Express
+# Aula prática
+
+# Módulo Express
 
 - Utilização do módulo 'express' para implementação de um servidor HTTP
 
@@ -416,3 +418,44 @@ ElasticSearch Web API
 **Recursos**
 
 - [Express](https://expressjs.com)
+
+# Desenho e implementação duma Web API 
+
+- Desenho e documentação duma Web API para gestão de tarefas
+- Swagger
+- Divisão nos módulos
+  - server.js
+  - tasks-web-api.js
+  - tasks-services.js
+  - tasks-db-mem.js
+- Implementação em memória - tasks-db-mem.js
+
+
+# Aula prática
+
+
+# Continuação da implementação da Web API
+
+- Tratamento de erros
+- Introdução de utilizadores
+- Token Authentication
+- Testes Unitários com Promises
+
+# Linguagem HTML
+
+- _Hypertext Markup Language (HTML)_
+  - Define a estrutura e significado (semântica) dos documentos
+  - Elementos, marcas (_Tags_) e Atributos
+  - Nós de texto
+  - Estrutura obrigatória de um Documento HTML:
+    - `<!DOCTYPE html>`
+    - `<html>`
+    - `<body>`
+    - `<head>`
+    - `<meta charset="utf-8">`
+  - _self-closing elements_: `<img>`, `<br>`, `<hr>`, etc
+  - Elementos sem qualquer significado semântico. Apenas servem como contentores para aplicar estilo : `<div>` e `<span>`
+  - Criação de _hyperlinks_: `<a href="http://shayhowe.com">Shay</a>`
+
+# Aula prática
+
