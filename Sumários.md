@@ -459,3 +459,20 @@ ElasticSearch Web API
 
 # Aula prática
 
+# Handlebars
+
+- npm install hbs
+- Handlebars templates
+  - `view`
+  - `model` 
+  - Instruções de controlo de fluxo na _view handlebars_ : 
+    - `{{#each property-array}} … {{/each}}`
+    - `{{#if }} ...{{else }}`
+  - Integração com Express - ver módulo server.js
+
+- Implementação do módulo tasks-web-ui.js
+
+**Recursos**
+
+[Handlebars](https://github.com/pillarjs/hbs)
+
