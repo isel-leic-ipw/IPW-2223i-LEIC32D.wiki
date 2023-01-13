@@ -476,3 +476,121 @@ ElasticSearch Web API
 
 [Handlebars](https://github.com/pillarjs/hbs)
 
+# Continuação da aula anterior
+
+- HTML Forms
+ - Content-Type: application/x-www-form-urlencoded
+ - `express.urlencoded` middleware 
+ - Post/Redirect/Get - ver tasks-web-ui.js
+ - Testes de integração
+   - supertest - npm install supertest --save-dev
+   - tasks-api.test.js
+ - Aula Prática
+
+
+# Cascading Style Sheets
+
+- `express.static` - serve conteúdos estático
+- _Cascading Style Sheets (CSS)_
+  - Linguagem de apresentação para definir a aparência do conteúdo
+  - CSS: Regra, _Selector_, _Properties_ e _Values_
+  - Sintaxe: `selector { propriedade:valor; ...}`
+  - Seletores simples:
+    - Tipo (elemento): `p`
+    - Classe: `.someClass`
+    - Id: `#someId`
+  - Seletores Combinados
+    - Descendentes: `p span`
+    - Filhos: `p > span`
+- Bootstrap
+- Handlebars - layout.hbs e {{{body}}}
+
+**Recursos**
+
+- [Learn to Code HTML & CSS](https://learn.shayhowe.com/html-css/)
+- [CSS Selectors](https://www.w3schools.com/cssref/css_selectors.asp)
+- [CSS Properties](https://www.w3schools.com/cssref/)
+- [Bootstrap](https://getbootstrap.com/docs/4.3/getting-started/introduction/)
+
+---
+
+# Express Middlewares, Cookies e Estado de sessão
+
+- _Middlewares_
+    - São funções que têm acesso ao objeto `Request` (`req`) e `Response` (`res`) e a função `next`, no cíclo de atendimento de um pedido HTTP.
+    - função com o descritor `(req, resp, next) => void`
+    - Podem realizar as seguintes tarefas:
+      - Executar código
+      - Alterar os objetos `Request` e `Response`
+      - Terminar o pedido (enviando a resposta)
+      - Invocar o _middleware_ seguinte
+
+- _Cookies_
+   - Request header `Cookie`
+   - Response header `Set-Cookie`
+   - Atributos: `Expire`, `path`, etc.
+   - Módulo `cookie-parser`
+   - Exemplo de utilização de cookies - cesto de compras
+
+- Módulo _expressSession_
+   - Exemplo de utilização com o cesto de compras
+
+
+# Módulo Passport
+
+- Passport middlewares
+   - `passport.initialize()`
+   - `passport.session()`
+
+- Functions
+  - login and logout
+  - serialize and deserialize
+
+- Exemplo de uso do passport
+
+# JavaScript no browser. Document Object Model
+
+- Document Object Model (DOM)
+  - Define a estrutura lógica, forma de acesso e manipulação de documentos.
+  - Obter elementos. `document`: 
+    - `document::getElementById()`, `document::querySelector()` e `document::querySelectorAll()`
+  - `document.body`
+  - Propriedade DOM de manipulação de elementos: 
+    - `innerHtml` -- `String` com conteúdo HTML dos elementos descendentes
+    - `innerText` -- `String` com apenas com o texto (sem HTML) dos elementos descendentes
+ 
+    - Eventos DOM
+
+    ```javascript
+        interface EventTarget: Node {
+            void  addEventListener(String type, EventListener listener);
+        }
+    ```
+
+- Fetch API
+  - Interface assíncrona baseada em Promises para obter recursos da rede
+  - Disponível em todos os web browsers (atuais), através da função global `fetch()` presente no objeto global
+  - Utilização básica:
+
+  ```javascript
+  fetch('http://localhost:8080/tasks')
+    .then(function(response) {
+      return response.json();
+    })
+    .then(function(tasks) {
+      console.log(JSON.stringify(tasks));
+    });
+  ```
+
+- Exemplos na aplicação de tarefas
+  - Remoção duma tarefa 
+  - Alterar uma tarefa
+
+**Recursos**
+
+- [Introduction](https://devdocs.io/dom/document_object_model/introduction)
+- [DOM Events](https://devdocs.io/dom/document_object_model/events)
+
+
+---
+
