@@ -487,6 +487,7 @@ ElasticSearch Web API
    - tasks-api.test.js
  - Aula Prática
 
+# Aula prática
 
 # Cascading Style Sheets
 
@@ -548,6 +549,8 @@ ElasticSearch Web API
 
 - Exemplo de uso do passport
 
+# Aula prática
+
 # JavaScript no browser. Document Object Model
 
 - Document Object Model (DOM)
@@ -591,6 +594,11 @@ ElasticSearch Web API
 - [Introduction](https://devdocs.io/dom/document_object_model/introduction)
 - [DOM Events](https://devdocs.io/dom/document_object_model/events)
 
+# Aula prática
+
+# Revisões
+
+# Aula prática
 
 ---
 
