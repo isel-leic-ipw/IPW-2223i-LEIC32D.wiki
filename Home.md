@@ -2,6 +2,7 @@
 ### LEIC32D - Inverno de 2021/2022
 Aulas de Introdução à Programação na Web da turma LEIC32D no inverno de 2022/2023
 
+* [Discussões Finais](https://github.com/isel-leic-ipw/IPW-2223i-LEIC32D/wiki/Discussões-Finais)
 * [Sumários](Sumários)
 * [Avaliação](https://github.com/isel-leic-ipw/IPW-2122v-LEIC31N/wiki/Evaluation)
 * [Bibliografia](https://github.com/isel-leic-ipw/IPW-2122v-LEIC31N/wiki/Bibliography)
