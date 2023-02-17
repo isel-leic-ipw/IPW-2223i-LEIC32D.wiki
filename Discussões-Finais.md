@@ -11,7 +11,7 @@
 - 10:00-10:45 - available, edit with group and student numbers.
 - 10:45-11:30 - available, edit with group and student numbers.
 - 11:30-12:15 - available, edit with group and student numbers.
-- 12:15-13:00 - 49487, 47718, 48337
+- 12:15-13:00 - G12 - 49487, 47718, 48337.
 
 
 
