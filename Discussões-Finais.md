@@ -15,7 +15,7 @@
 
 # Friday, 2023-03-03
 
-- 9:00-10:00 - available, edit with group and student numbers.
+- 9:00-10:00 - G01 - 48308, 48316 , 48298
 - 10:00-10:45 - available, edit with group and student numbers.
 - 11:00-11:45 - g23 - 48281
 - 11:45-12:30 - G9 - 44794, 44799, 46042
