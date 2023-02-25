@@ -13,6 +13,14 @@
 - 11:30-12:15 - G5 - 48291, 48264.
 - 12:15-13:00 - G12 - 49487, 47718, 48337.
 
+# Friday, 2023-03-03
+
+- 9:00-10:00 - available, edit with group and student numbers.
+- 10:00-10:45 - available, edit with group and student numbers.
+- 11:00-11:45 - available, edit with group and student numbers.
+- 11:45-12:30 - available, edit with group and student numbers.
+- 12:30-13:15 - available, edit with group and student numbers.
+
 
 
 
