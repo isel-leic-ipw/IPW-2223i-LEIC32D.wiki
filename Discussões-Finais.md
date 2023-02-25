@@ -17,7 +17,7 @@
 
 - 9:00-10:00 - available, edit with group and student numbers.
 - 10:00-10:45 - available, edit with group and student numbers.
-- 11:00-11:45 - available, edit with group and student numbers.
+- 11:00-11:45 - g23 - 48281
 - 11:45-12:30 - G9 - 44794, 44799, 46042
 - 12:30-13:15 - G20 - 47269
 
