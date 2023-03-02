@@ -24,7 +24,7 @@
 # Wednesday, 2023-03-08
 
 - 10:00-10:45 - available, edit with group and student numbers.
-- 10:45-11:30 - available, edit with group and student numbers.
+- 10:45-11:30 - G04 - 49464, 49473, 49452
 - 11:30-12:15 - available, edit with group and student numbers.
 - 12:15-13:00 - G11 - 48285, 48295.
 
