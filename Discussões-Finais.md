@@ -21,5 +21,18 @@
 - 11:45-12:30 - G9 - 44794, 44799, 46042
 - 12:30-13:15 - G20 - 47269
 
+# Wednesday, 2023-03-08
+
+- 10:00-10:45 - available, edit with group and student numbers.
+- 10:45-11:30 - available, edit with group and student numbers.
+- 11:30-12:15 - available, edit with group and student numbers.
+- 12:15-13:00 - available, edit with group and student numbers.
+
+# Thursday, 2023-03-09
+
+- 9:00-9:45 - available, edit with group and student numbers.
+- 9:45-10:30 - available, edit with group and student numbers.
+- 10:30-11:15 - available, edit with group and student numbers.
+- 11:15-12:00 - available, edit with group and student numbers.
 
 
