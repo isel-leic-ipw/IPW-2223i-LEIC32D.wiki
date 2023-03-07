@@ -30,7 +30,7 @@
 
 # Thursday, 2023-03-09
 
-- 9:00-9:45 - available, edit with group and student numbers.
+- 9:00-9:45 - G02 - 48905
 - 9:45-10:30 - available, edit with group and student numbers.
 - 10:30-11:15 - available, edit with group and student numbers.
 - 11:15-12:00 - G37 - 46004
