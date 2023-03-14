@@ -30,9 +30,13 @@
 
 # Thursday, 2023-03-09
 
-- 9:00-9:45 - G02 - 48905
-- 9:45-10:30 - available, edit with group and student numbers.
-- 10:30-11:15 - available, edit with group and student numbers.
 - 11:15-12:00 - G37 - 46004
+
+# Friday, 2023-03-17 (Remote - Zoom)
+
+- 9:00-9:45 - G02 - 48905
+- 9:45-10:30 - G12 - 48926, 49418
+- 10:30-11:15 - G23 - 48281
+
 
 
